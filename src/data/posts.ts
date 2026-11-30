@@ -43,7 +43,9 @@ export const galleryPosts: GalleryPost[] = [
     date_es: "17 de noviembre de 2026",
     media: [
       img("/gallery/iyambae-lanzamiento-watson-bookcubers-1.jpg"),
+      vid("/gallery/iyambae-lanzamiento-watson-bookcubers-video-2.mp4"),
       img("/gallery/iyambae-lanzamiento-watson-bookcubers-2.jpg"),
+      vid("/gallery/iyambae-lanzamiento-watson-bookcubers-video-1.mp4"),
       img("/gallery/iyambae-lanzamiento-watson-bookcubers-3.jpg"),
       img("/gallery/iyambae-lanzamiento-watson-bookcubers-4.jpg"),
       img("/gallery/iyambae-lanzamiento-watson-bookcubers-5.jpg"),
