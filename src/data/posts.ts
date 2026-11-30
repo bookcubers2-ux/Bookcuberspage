@@ -29,6 +29,35 @@ const vid = (src: string): PostMedia => ({ src, type: "video" });
 
 export const galleryPosts: GalleryPost[] = [
   {
+    id: "manus-level-up-for-good-2026",
+    category: "education",
+    title_en: "Level Up for Good: 33 young people built 9 social impact games with AI",
+    title_es: "Level Up for Good: 33 jóvenes crearon 9 videojuegos de impacto social con IA",
+    caption_en:
+      "On Thursday 27 November, at the Library of UAGRM's International Relations programme, 33 young people worked in teams to build 9 social impact video games without writing a single line of code. It was \"Level Up for Good: Build a Social Impact Game with Manus\", the workshop our president, Carlos Olivera, organised as a Manus Fellow in Santa Cruz, as part of Impact Arcades, the GivingTuesday and Games for Change initiative. We opened with an uncomfortable question: is artificial intelligence a friend or a threat? Then we looked at the difference between a chatbot, which answers, and an agent, which acts. You bring the idea; Manus brings the hands. Each team chose a real problem in Santa Cruz, decided what kind of game it wanted and built it with an AI agent, prompt by prompt, one change at a time. At the end, every game was tested on a phone and shown on screen to the whole room. Thank you to everyone who gave up a Thursday afternoon to build something for their city. This was the first of our workshops; more are coming. The workshop was organised independently: Manus provided credits and resources for participants, and it is not an official Manus event.",
+    caption_es:
+      "El jueves 27 de noviembre, en la Biblioteca de la Carrera de Relaciones Internacionales de la UAGRM, 33 jóvenes crearon en equipos 9 videojuegos con propósito social, sin escribir una sola línea de código. Fue \"Level Up for Good: Build a Social Impact Game with Manus\", el taller que nuestro presidente, Carlos Olivera, organizó como Manus Fellow en Santa Cruz, dentro de Impact Arcades, la iniciativa de GivingTuesday y Games for Change. Arrancamos con una pregunta incómoda: ¿la inteligencia artificial es amiga o amenaza? Después vimos la diferencia entre un chatbot, que responde, y un agente, que hace. Tú pones la idea; Manus pone las manos. Cada equipo eligió un problema real de Santa Cruz, decidió qué tipo de juego quería y lo construyó con un agente de IA, prompt por prompt, un cambio a la vez. Al final, cada juego se probó en el celular y se mostró en pantalla frente a toda la sala. Gracias a cada persona que dedicó su jueves por la tarde a construir algo para su ciudad. Este fue el primero de nuestros talleres; se vienen más. El taller fue organizado de forma independiente: Manus aportó créditos y recursos para las y los participantes, y no es un evento oficial de Manus.",
+    location_en: "Library of International Relations, UAGRM · Santa Cruz, Bolivia",
+    location_es: "Biblioteca de Relaciones Internacionales, UAGRM · Santa Cruz, Bolivia",
+    date_en: "November 27, 2026",
+    date_es: "27 de noviembre de 2026",
+    media: [
+      img("/gallery/manus-level-up-for-good-bookcubers-1.jpg"),
+      img("/gallery/manus-level-up-for-good-bookcubers-2.jpg"),
+      vid("/gallery/manus-level-up-for-good-bookcubers-video-1.mp4"),
+      img("/gallery/manus-level-up-for-good-bookcubers-3.jpg"),
+      img("/gallery/manus-level-up-for-good-bookcubers-4.jpg"),
+      vid("/gallery/manus-level-up-for-good-bookcubers-video-2.mp4"),
+      img("/gallery/manus-level-up-for-good-bookcubers-5.jpg"),
+      img("/gallery/manus-level-up-for-good-bookcubers-6.jpg"),
+      vid("/gallery/manus-level-up-for-good-bookcubers-video-3.mp4"),
+      img("/gallery/manus-level-up-for-good-bookcubers-7.jpg"),
+      img("/gallery/manus-level-up-for-good-bookcubers-8.jpg"),
+      vid("/gallery/manus-level-up-for-good-bookcubers-video-4.mp4"),
+    ],
+    credit: null,
+  },
+  {
     id: "iyambae-lanzamiento-watson-2026",
     category: "community",
     title_en: "We launched Iyambae, our Basecamp for the Watson Institute's Enlight Fellowship",
