@@ -29,6 +29,28 @@ const vid = (src: string): PostMedia => ({ src, type: "video" });
 
 export const galleryPosts: GalleryPost[] = [
   {
+    id: "iyambae-lanzamiento-watson-2026",
+    category: "community",
+    title_en: "We launched Iyambae, our Basecamp for the Watson Institute's Enlight Fellowship",
+    title_es: "Lanzamos Iyambae, nuestro Basecamp del Enlight Fellowship del Watson Institute",
+    caption_en:
+      "On Tuesday 17 November we launched Iyambae at the International Relations building of UAGRM, together with CJIAL (Latin American Youth Council on Artificial Intelligence) and Nabbu. It was the Basecamp of Cristhian Vargas, our treasurer and the first Bolivian selected for the 2026 Enlight Fellowship. That programme is run by the Watson Institute (United States, 3,600+ alumni in 81 countries) and the Enlight Foundation for young leaders building youth mental wellbeing solutions. Iyambae means \"without an owner\" in Guarani, and that is the idea: your story is yours. It is a storytelling platform born in Charagua, Bolivia's first autonomous Indigenous government. There is no mental health service there, and city services never arrive because of distance and language. So we run storytelling workshops in Guarani and Spanish, and we train young people themselves as facilitators. Whoever was listened to becomes the one who listens. The platform works offline and records nothing without prior consent. It protects identity with anonymous codes and takes stories as audio, a guided questionnaire or drawings, which can also be turned into braille. At the launch we opened a new door for university students. Each student gets a private space to make sense of what they are living and turn their story into a motivation letter, an interview or their professional profile. With Nabbu, our scholarship app, that story goes out to find opportunities. Iyambae builds your story; Nabbu finds where to tell it. Thank you to UAGRM's International Relations programme for hosting us, to CJIAL for joining, and to the Watson Institute and the Enlight Foundation for their trust. Onward!",
+    caption_es:
+      "El martes 17 de noviembre presentamos Iyambae en el edificio de la Carrera de Relaciones Internacionales de la UAGRM, junto a CJIAL (Consejo Juvenil de Inteligencia Artificial en Latinoamérica) y Nabbu. Fue el Basecamp de Cristhian Vargas, nuestro tesorero y el primer boliviano seleccionado en el Enlight Fellowship 2026. Ese programa lo organizan el Watson Institute (Estados Unidos, con más de 3.600 alumni en 81 países) y la Enlight Foundation para líderes jóvenes que crean soluciones de bienestar mental. Iyambae significa \"sin dueño\" en guaraní, y esa es la idea: tu historia es tuya. Es una plataforma de storytelling que nació en Charagua, el primer gobierno indígena autónomo de Bolivia. Allí no hay ningún servicio de salud mental, y los de la ciudad no llegan por la distancia ni por el idioma. Por eso hacemos talleres de narración en guaraní y en español, y formamos a los mismos jóvenes como facilitadores. El que fue escuchado se convierte en el que escucha. La plataforma funciona sin internet y no graba nada sin consentimiento previo. Protege la identidad con códigos anónimos y acepta historias en audio, en cuestionario o en dibujo, que también pueden pasarse a braille. En el lanzamiento abrimos una nueva puerta, la universitaria. Ahí cada estudiante tiene un espacio privado para ordenar lo que vive y convertir su historia en una carta de motivación, una entrevista o su perfil profesional. Con Nabbu, nuestra app de becas, esa historia sale a buscar oportunidades. Iyambae construye tu historia; Nabbu encuentra dónde contarla. Gracias a la Carrera de Relaciones Internacionales de la UAGRM por abrirnos su casa, a CJIAL por sumarse y al Watson Institute y la Enlight Foundation por la confianza. ¡Seguimos!",
+    location_en: "International Relations, UAGRM · Santa Cruz, Bolivia",
+    location_es: "Relaciones Internacionales, UAGRM · Santa Cruz, Bolivia",
+    date_en: "November 17, 2026",
+    date_es: "17 de noviembre de 2026",
+    media: [
+      img("/gallery/iyambae-lanzamiento-watson-bookcubers-1.jpg"),
+      img("/gallery/iyambae-lanzamiento-watson-bookcubers-2.jpg"),
+      img("/gallery/iyambae-lanzamiento-watson-bookcubers-3.jpg"),
+      img("/gallery/iyambae-lanzamiento-watson-bookcubers-4.jpg"),
+      img("/gallery/iyambae-lanzamiento-watson-bookcubers-5.jpg"),
+    ],
+    credit: null,
+  },
+  {
     id: "rightsx-summit-2026",
     category: "global",
     title_en: "Bookcubers will collaborate with the RightsX Summit 2026 and support Panel B",
